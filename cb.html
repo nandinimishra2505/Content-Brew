@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Content Brew | Creator Spaces</title>
+  <link rel="stylesheet" href="cbstyle.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Content Brew</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#spaces">Spaces</a>
+    <a href="#how">How It Works</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Create Better Content. Without Buying Everything.</h2>
+  <p>Book aesthetic rooms & professional setups by the hour.</p>
+</section>
+
+<section id="spaces" class="section gray">
+  <h2>Popular Creator Spaces</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>🎙 Podcast Room</h3>
+      <p>Sound-proof room with mic & lights</p>
+      <span>₹500 / hour</span>
+      <button onclick="bookSpace('Podcast Room', 500)">Book Now</button>
+    </div>
+
+    <div class="card">
+      <h3>🎥 Reel Studio</h3>
+      <p>Aesthetic background & ring lights</p>
+      <span>₹300 / hour</span>
+      <button onclick="bookSpace('Reel Studio', 300)">Book Now</button>
+    </div>
+
+    <div class="card">
+      <h3>📸 Product Shoot Setup</h3>
+      <p>Minimal setup with softbox lighting</p>
+      <span>₹400 / hour</span>
+      <button onclick="bookSpace('Product Shoot Setup', 400)">Book Now</button>
+    </div>
+  </div>
+
+  <p id="bookingMessage"></p>
+</section>
+
+<footer>
+  <p>© 2026 Content Brew | Built for creators</p>
+</footer>
+
+<script src="cbscript.js"></script>
+</body>
+</html>
